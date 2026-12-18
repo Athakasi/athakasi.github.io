@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="100%" height="100%">
+  
+  <defs>
+    <linearGradient id="mainBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12141a" />
+      <stop offset="100%" stop-color="#181a24" />
+    </linearGradient>
+
+    <linearGradient id="headerTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <linearGradient id="tblHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+
+    <filter id="boxShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#mainBg)" />
+  
+    <!-- Sidebar Area -->
+    <rect width="210" height="750" fill="#5865f2" />
+
+    <!-- Top Logo Header -->
+    <g transform="translate(20, 24)">
+      <text x="0" y="30" font-size="28">📦</text>
+      <text x="38" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="900" fill="#ffffff" letter-spacing="0.8">SI-BARANG</text>
+    </g>
+
+    <!-- Navigation Items -->
+    
+        <g transform="translate(0, 100)">
+          <rect width="210" height="42" rx="0" fill="#3b44aa" />
+          <rect x="0" y="0" width="5" height="42" fill="#ffffff" />
+          <text x="22" y="27" font-size="16">📊</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.6">DASHBOARD</text>
+          
+        </g>
+      
+        <g transform="translate(0, 152)">
+          <text x="22" y="27" font-size="16">📁</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">KATEGORI BARANG</text>
+          
+        </g>
+      
+        <g transform="translate(0, 204)">
+          <text x="22" y="27" font-size="16">📦</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">DAFTAR BARANG</text>
+          
+        </g>
+      
+        <g transform="translate(0, 256)">
+          <text x="22" y="27" font-size="16">📥</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">BARANG MASUK</text>
+          
+        </g>
+      
+        <g transform="translate(0, 308)">
+          <text x="22" y="27" font-size="16">📤</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">BARANG KELUAR</text>
+          
+        </g>
+      
+        <g transform="translate(0, 360)">
+          <text x="22" y="27" font-size="16">📋</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">LAPORAN</text>
+          <text x="185" y="26" font-size="11" fill="#c7d2fe">▾</text>
+        </g>
+      
+        <g transform="translate(0, 412)">
+          <text x="22" y="27" font-size="16">👥</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">MANAJEMEN ADMIN</text>
+          
+        </g>
+      
+
+    <!-- Bottom User Admin Card -->
+    <g transform="translate(14, 645)">
+      <circle cx="20" cy="20" r="18" fill="#4752c4" />
+      <text x="12" y="26" font-size="16">👤</text>
+      <text x="46" y="16" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">admin</text>
+      <text x="46" y="32" font-family="sans-serif" font-size="11" fill="#c7d2fe">Admin</text>
+      
+      <!-- Logout Button -->
+      <g transform="translate(0, 46)">
+        <rect width="78" height="28" rx="6" fill="#4049b0" />
+        <text x="10" y="19" font-size="12">🚪</text>
+        <text x="28" y="19" font-family="sans-serif" font-size="11" font-weight="600" fill="#ffffff">Logout</text>
+      </g>
+    </g>
+  
+
+  <g transform="translate(240, 24)">
+    <text x="0" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="900" fill="url(#headerTextGrad)" letter-spacing="1">DASHBOARD OVERVIEW</text>
+    <line x1="0" y1="50" x2="380" y2="50" stroke="#818cf8" stroke-width="2" />
+
+    <!-- 3 Stat Cards -->
+    <g transform="translate(0, 80)">
+      <!-- Card 1 -->
+      <g filter="url(#boxShadow)">
+        <rect width="295" height="115" rx="12" fill="#1d202b" stroke="#2a2e3d" stroke-width="1" />
+        <text x="24" y="68" font-size="34">📦</text>
+        <text x="85" y="48" font-family="sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="0.8">TOTAL BARANG</text>
+        <text x="85" y="90" font-family="sans-serif" font-size="34" font-weight="900" fill="#ffffff">15</text>
+      </g>
+      <!-- Card 2 -->
+      <g transform="translate(315, 0)" filter="url(#boxShadow)">
+        <rect width="295" height="115" rx="12" fill="#1d202b" stroke="#2a2e3d" stroke-width="1" />
+        <text x="24" y="68" font-size="34">📥</text>
+        <text x="85" y="48" font-family="sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="0.8">MASUK BULAN INI</text>
+        <text x="85" y="90" font-family="sans-serif" font-size="34" font-weight="900" fill="#ffffff">0</text>
+      </g>
+      <!-- Card 3 -->
+      <g transform="translate(630, 0)" filter="url(#boxShadow)">
+        <rect width="295" height="115" rx="12" fill="#1d202b" stroke="#2a2e3d" stroke-width="1" />
+        <text x="24" y="68" font-size="34">📤</text>
+        <text x="85" y="48" font-family="sans-serif" font-size="11" font-weight="700" fill="#94a3b8" letter-spacing="0.8">KELUAR BULAN INI</text>
+        <text x="85" y="90" font-family="sans-serif" font-size="34" font-weight="900" fill="#ffffff">10</text>
+      </g>
+    </g>
+
+    <!-- Section Heading -->
+    <text x="0" y="242" font-family="sans-serif" font-size="17" font-weight="700" fill="#ffffff">5 Barang Ditambahkan Terbaru</text>
+    <g transform="translate(755, 218)">
+      <rect width="170" height="36" rx="8" fill="#5865f2" />
+      <text x="85" y="23" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Lihat Semua Barang →</text>
+    </g>
+
+    <!-- Table 5 Barang Terbaru (6 Columns) -->
+    <g transform="translate(0, 268)" filter="url(#boxShadow)">
+      <rect width="925" height="425" rx="12" fill="#181a24" stroke="#282c3c" stroke-width="1" />
+      
+      <!-- Table Header -->
+      <path d="M 0 12 Q 0 0 12 0 L 913 0 Q 925 0 925 12 L 925 48 L 0 48 Z" fill="url(#tblHead)" />
+      <text x="25" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">NO</text>
+      <text x="70" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">NAMA BARANG</text>
+      <text x="330" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">KATEGORI</text>
+      <text x="490" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">STOK</text>
+      <text x="560" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">TANGGAL DITAMBAH</text>
+      <text x="730" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">KETERANGAN</text>
+
+      
+        <g transform="translate(0, 48)">
+          <rect width="925" height="75" fill="#1b1d28" />
+          <text x="28" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">1</text>
+          <text x="70" y="44" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Sabun Cuci Tangan Dettol 250ml Pump</text>
+          <text x="330" y="44" font-family="sans-serif" font-size="12" fill="#c7d2fe">Kebersihan &amp; Sanitasi</text>
+          
+          <circle cx="505" cy="38" r="14" fill="#3b82f6" />
+          <text x="505" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">30</text>
+          
+          <text x="560" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">10/07/2026</text>
+          <text x="730" y="44" font-family="sans-serif" font-size="11.5" fill="#cbd5e1">Handwash antibakteri untuk wastafel sekolah</text>
+        </g>
+        <line x1="0" y1="123" x2="925" y2="123" stroke="#282c3c" stroke-width="1" />
+      
+        <g transform="translate(0, 123)">
+          <rect width="925" height="75" fill="#161822" />
+          <text x="28" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">2</text>
+          <text x="70" y="44" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Cairan Pembersih Lantai Wipol 750ml</text>
+          <text x="330" y="44" font-family="sans-serif" font-size="12" fill="#c7d2fe">Kebersihan &amp; Sanitasi</text>
+          
+          <circle cx="505" cy="38" r="14" fill="#3b82f6" />
+          <text x="505" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">22</text>
+          
+          <text x="560" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">08/07/2026</text>
+          <text x="730" y="44" font-family="sans-serif" font-size="11.5" fill="#cbd5e1">Desinfektan aroma pinus untuk sanitasi ruangan</text>
+        </g>
+        <line x1="0" y1="198" x2="925" y2="198" stroke="#282c3c" stroke-width="1" />
+      
+        <g transform="translate(0, 198)">
+          <rect width="925" height="75" fill="#1b1d28" />
+          <text x="28" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">3</text>
+          <text x="70" y="44" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Stopkontak Kabel 5 Lubang Uticon 3M</text>
+          <text x="330" y="44" font-family="sans-serif" font-size="12" fill="#c7d2fe">Perlengkapan Kelas</text>
+          
+          <circle cx="505" cy="38" r="14" fill="#3b82f6" />
+          <text x="505" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">16</text>
+          
+          <text x="560" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">05/07/2026</text>
+          <text x="730" y="44" font-family="sans-serif" font-size="11.5" fill="#cbd5e1">Terminal kuningan anti panas dengan saklar</text>
+        </g>
+        <line x1="0" y1="273" x2="925" y2="273" stroke="#282c3c" stroke-width="1" />
+      
+        <g transform="translate(0, 273)">
+          <rect width="925" height="75" fill="#161822" />
+          <text x="28" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">4</text>
+          <text x="70" y="44" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Papan Whiteboard Gantung 120x240cm</text>
+          <text x="330" y="44" font-family="sans-serif" font-size="12" fill="#c7d2fe">Perlengkapan Kelas</text>
+          
+          <circle cx="505" cy="38" r="14" fill="#3b82f6" />
+          <text x="505" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">10</text>
+          
+          <text x="560" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">02/07/2026</text>
+          <text x="730" y="44" font-family="sans-serif" font-size="11.5" fill="#cbd5e1">Papan tulis formika putih berkualitas tinggi</text>
+        </g>
+        <line x1="0" y1="348" x2="925" y2="348" stroke="#282c3c" stroke-width="1" />
+      
+        <g transform="translate(0, 348)">
+          <rect width="925" height="75" fill="#1b1d28" />
+          <text x="28" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">5</text>
+          <text x="70" y="44" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Penghapus Whiteboard Magnetik</text>
+          <text x="330" y="44" font-family="sans-serif" font-size="12" fill="#c7d2fe">Perlengkapan Kelas</text>
+          
+          <circle cx="505" cy="38" r="14" fill="#3b82f6" />
+          <text x="505" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">28</text>
+          
+          <text x="560" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">01/07/2026</text>
+          <text x="730" y="44" font-family="sans-serif" font-size="11.5" fill="#cbd5e1">Penghapus papan tulis magnetik ergonomis</text>
+        </g>
+        
+      
+    </g>
+  </g>
+</svg>

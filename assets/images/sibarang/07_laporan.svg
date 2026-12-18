@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="100%" height="100%">
+  
+  <defs>
+    <linearGradient id="mainBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12141a" />
+      <stop offset="100%" stop-color="#181a24" />
+    </linearGradient>
+
+    <linearGradient id="headerTextGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+
+    <linearGradient id="tblHead" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+
+    <filter id="boxShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#mainBg)" />
+  
+    <!-- Sidebar Area -->
+    <rect width="210" height="750" fill="#5865f2" />
+
+    <!-- Top Logo Header -->
+    <g transform="translate(20, 24)">
+      <text x="0" y="30" font-size="28">📦</text>
+      <text x="38" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="900" fill="#ffffff" letter-spacing="0.8">SI-BARANG</text>
+    </g>
+
+    <!-- Navigation Items -->
+    
+        <g transform="translate(0, 100)">
+          <text x="22" y="27" font-size="16">📊</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">DASHBOARD</text>
+          
+        </g>
+      
+        <g transform="translate(0, 152)">
+          <text x="22" y="27" font-size="16">📁</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">KATEGORI BARANG</text>
+          
+        </g>
+      
+        <g transform="translate(0, 204)">
+          <text x="22" y="27" font-size="16">📦</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">DAFTAR BARANG</text>
+          
+        </g>
+      
+        <g transform="translate(0, 256)">
+          <text x="22" y="27" font-size="16">📥</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">BARANG MASUK</text>
+          
+        </g>
+      
+        <g transform="translate(0, 308)">
+          <text x="22" y="27" font-size="16">📤</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">BARANG KELUAR</text>
+          
+        </g>
+      
+        <g transform="translate(0, 360)">
+          <rect width="210" height="42" rx="0" fill="#3b44aa" />
+          <rect x="0" y="0" width="5" height="42" fill="#ffffff" />
+          <text x="22" y="27" font-size="16">📋</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.6">LAPORAN</text>
+          <text x="185" y="26" font-size="11" fill="#c7d2fe">▾</text>
+        </g>
+      
+        <g transform="translate(0, 412)">
+          <text x="22" y="27" font-size="16">👥</text>
+          <text x="52" y="26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#c7d2fe" letter-spacing="0.6">MANAJEMEN ADMIN</text>
+          
+        </g>
+      
+
+    <!-- Bottom User Admin Card -->
+    <g transform="translate(14, 645)">
+      <circle cx="20" cy="20" r="18" fill="#4752c4" />
+      <text x="12" y="26" font-size="16">👤</text>
+      <text x="46" y="16" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">admin</text>
+      <text x="46" y="32" font-family="sans-serif" font-size="11" fill="#c7d2fe">Admin</text>
+      
+      <!-- Logout Button -->
+      <g transform="translate(0, 46)">
+        <rect width="78" height="28" rx="6" fill="#4049b0" />
+        <text x="10" y="19" font-size="12">🚪</text>
+        <text x="28" y="19" font-family="sans-serif" font-size="11" font-weight="600" fill="#ffffff">Logout</text>
+      </g>
+    </g>
+  
+
+  <g transform="translate(240, 24)">
+    <text x="0" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="900" fill="url(#headerTextGrad)" letter-spacing="1">LAPORAN REKAPITULASI ARUS STOK</text>
+    <line x1="0" y1="50" x2="520" y2="50" stroke="#818cf8" stroke-width="2" />
+
+    <g transform="translate(710, 14)">
+      <rect width="215" height="38" rx="8" fill="#1e2230" stroke="#374151" stroke-width="1" />
+      <text x="107" y="24" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#f8fafc">🖨️ Cetak Dokumen Laporan</text>
+    </g>
+
+    <g transform="translate(0, 80)" filter="url(#boxShadow)">
+      <rect width="925" height="85" rx="12" fill="#1d202b" stroke="#2a2e3d" stroke-width="1" />
+      
+      <text x="25" y="28" font-family="sans-serif" font-size="11" font-weight="700" fill="#94a3b8">Tanggal Awal</text>
+      <rect x="25" y="38" width="260" height="34" rx="6" fill="#13151f" stroke="#374151" stroke-width="1" />
+      <text x="40" y="60" font-family="sans-serif" font-size="12" fill="#cbd5e1">08/01/2026</text>
+
+      <text x="310" y="28" font-family="sans-serif" font-size="11" font-weight="700" fill="#94a3b8">Tanggal Akhir</text>
+      <rect x="310" y="38" width="260" height="34" rx="6" fill="#13151f" stroke="#374151" stroke-width="1" />
+      <text x="325" y="60" font-family="sans-serif" font-size="12" fill="#cbd5e1">08/31/2026</text>
+
+      <g transform="translate(595, 38)">
+        <rect width="140" height="34" rx="6" fill="#5865f2" />
+        <text x="70" y="22" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">🔍 Filter Periode</text>
+      </g>
+    </g>
+
+    <g transform="translate(0, 185)">
+      <g filter="url(#boxShadow)">
+        <rect width="295" height="85" rx="12" fill="#1d202b" stroke="#2a2e3d" stroke-width="1" />
+        <text x="20" y="32" font-family="sans-serif" font-size="11" font-weight="700" fill="#94a3b8">Total Barang Masuk</text>
+        <text x="20" y="66" font-family="sans-serif" font-size="28" font-weight="900" fill="#22c55e">+0</text>
+      </g>
+      <g transform="translate(315, 0)" filter="url(#boxShadow)">
+        <rect width="295" height="85" rx="12" fill="#1d202b" stroke="#2a2e3d" stroke-width="1" />
+        <text x="20" y="32" font-family="sans-serif" font-size="11" font-weight="700" fill="#94a3b8">Total Barang Keluar</text>
+        <text x="20" y="66" font-family="sans-serif" font-size="28" font-weight="900" fill="#ef4444">-10</text>
+      </g>
+      <g transform="translate(630, 0)" filter="url(#boxShadow)">
+        <rect width="295" height="85" rx="12" fill="#1d202b" stroke="#2a2e3d" stroke-width="1" />
+        <text x="20" y="32" font-family="sans-serif" font-size="11" font-weight="700" fill="#94a3b8">Periode Laporan</text>
+        <text x="20" y="62" font-family="sans-serif" font-size="15" font-weight="800" fill="#c084fc">01/08/2026 s/d 31/08/2026</text>
+      </g>
+    </g>
+
+    <g transform="translate(0, 290)" filter="url(#boxShadow)">
+      <rect width="925" height="380" rx="12" fill="#181a24" stroke="#282c3c" stroke-width="1" />
+      <path d="M 0 12 Q 0 0 12 0 L 913 0 Q 925 0 925 12 L 925 48 L 0 48 Z" fill="url(#tblHead)" />
+      <text x="25" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">NO</text>
+      <text x="70" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">NAMA BARANG</text>
+      <text x="460" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">STOK AWAL</text>
+      <text x="590" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">MASUK</text>
+      <text x="700" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">KELUAR</text>
+      <text x="810" y="30" font-family="sans-serif" font-size="11" font-weight="800" fill="#ffffff">STOK AKHIR</text>
+
+      
+        <g transform="translate(0, 48)">
+          <rect width="925" height="75" fill="#1b1d28" />
+          <text x="28" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">1</text>
+          <text x="70" y="44" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Cairan Pembersih Lantai Wipol 750ml</text>
+          
+          <circle cx="485" cy="38" r="14" fill="#3b82f6" />
+          <text x="485" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">22</text>
+
+          <circle cx="605" cy="38" r="14" fill="#16a34a" />
+          <text x="605" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">+0</text>
+
+          <circle cx="715" cy="38" r="14" fill="#64748b" />
+          <text x="715" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">-0</text>
+
+          <circle cx="835" cy="38" r="14" fill="#7c3aed" />
+          <text x="835" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">22</text>
+        </g>
+        <line x1="0" y1="123" x2="925" y2="123" stroke="#282c3c" stroke-width="1" />
+      
+        <g transform="translate(0, 123)">
+          <rect width="925" height="75" fill="#161822" />
+          <text x="28" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">2</text>
+          <text x="70" y="44" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Gelas Ukur 100ml Herma Glass</text>
+          
+          <circle cx="485" cy="38" r="14" fill="#3b82f6" />
+          <text x="485" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">25</text>
+
+          <circle cx="605" cy="38" r="14" fill="#16a34a" />
+          <text x="605" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">+0</text>
+
+          <circle cx="715" cy="38" r="14" fill="#64748b" />
+          <text x="715" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">-0</text>
+
+          <circle cx="835" cy="38" r="14" fill="#7c3aed" />
+          <text x="835" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">25</text>
+        </g>
+        <line x1="0" y1="198" x2="925" y2="198" stroke="#282c3c" stroke-width="1" />
+      
+        <g transform="translate(0, 198)">
+          <rect width="925" height="75" fill="#1b1d28" />
+          <text x="28" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">3</text>
+          <text x="70" y="44" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Kabel HDMI 5 Meter Braided</text>
+          
+          <circle cx="485" cy="38" r="14" fill="#3b82f6" />
+          <text x="485" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">15</text>
+
+          <circle cx="605" cy="38" r="14" fill="#16a34a" />
+          <text x="605" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">+0</text>
+
+          <circle cx="715" cy="38" r="14" fill="#64748b" />
+          <text x="715" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">-0</text>
+
+          <circle cx="835" cy="38" r="14" fill="#7c3aed" />
+          <text x="835" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">15</text>
+        </g>
+        <line x1="0" y1="273" x2="925" y2="273" stroke="#282c3c" stroke-width="1" />
+      
+        <g transform="translate(0, 273)">
+          <rect width="925" height="75" fill="#161822" />
+          <text x="28" y="44" font-family="sans-serif" font-size="12" fill="#94a3b8">4</text>
+          <text x="70" y="44" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Sabun Cuci Tangan Dettol 250ml Pump</text>
+          
+          <circle cx="485" cy="38" r="14" fill="#3b82f6" />
+          <text x="485" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">40</text>
+
+          <circle cx="605" cy="38" r="14" fill="#16a34a" />
+          <text x="605" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">+0</text>
+
+          <circle cx="715" cy="38" r="14" fill="#ef4444" />
+          <text x="715" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">-10</text>
+
+          <circle cx="835" cy="38" r="14" fill="#7c3aed" />
+          <text x="835" y="43" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">30</text>
+        </g>
+        
+      
+    </g>
+  </g>
+</svg>

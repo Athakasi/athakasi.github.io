@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="65%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.38" />
+      <stop offset="45%" stop-color="#7c3aed" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#090b14" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="topAura" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#090b14" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e17" />
+      <stop offset="50%" stop-color="#111524" />
+      <stop offset="100%" stop-color="#080a10" />
+    </linearGradient>
+
+    <!-- Text Gradients -->
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="35%" stop-color="#f8faff" />
+      <stop offset="70%" stop-color="#c7d2fe" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+
+    <linearGradient id="subGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a5b4fc" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <!-- 3D Cube Isometric Gradients -->
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca" />
+      <stop offset="100%" stop-color="#312e81" />
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#3730a3" />
+    </linearGradient>
+
+    <!-- Pill Glass Gradient -->
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03" />
+    </linearGradient>
+
+    <!-- Card Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.6" />
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="textGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <!-- Base Card Background -->
+  <rect width="800" height="520" fill="url(#bgBase)" rx="24" />
+  
+  <!-- Subtle Grid Blueprint Pattern -->
+  <g opacity="0.07" stroke="#818cf8" stroke-width="1">
+    <line x1="40" y1="0" x2="40" y2="520" />
+    <line x1="120" y1="0" x2="120" y2="520" />
+    <line x1="200" y1="0" x2="200" y2="520" />
+    <line x1="280" y1="0" x2="280" y2="520" />
+    <line x1="360" y1="0" x2="360" y2="520" />
+    <line x1="440" y1="0" x2="440" y2="520" />
+    <line x1="520" y1="0" x2="520" y2="520" />
+    <line x1="600" y1="0" x2="600" y2="520" />
+    <line x1="680" y1="0" x2="680" y2="520" />
+    <line x1="760" y1="0" x2="760" y2="520" />
+    
+    <line x1="0" y1="40" x2="800" y2="40" />
+    <line x1="0" y1="120" x2="800" y2="120" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="280" x2="800" y2="280" />
+    <line x1="0" y1="360" x2="800" y2="360" />
+    <line x1="0" y1="440" x2="800" y2="440" />
+  </g>
+
+  <!-- Ambient Radiant Glows -->
+  <rect width="800" height="520" fill="url(#bgGlow)" rx="24" />
+  <rect width="800" height="260" fill="url(#topAura)" rx="24" />
+
+  <!-- Outer Tech Border Frame -->
+  <rect x="1.5" y="1.5" width="797" height="517" rx="23" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" opacity="0.65" />
+
+  <!-- Decorative Orbit Rings behind Icon -->
+  <ellipse cx="400" cy="175" rx="150" ry="52" fill="none" stroke="#6366f1" stroke-width="1" stroke-dasharray="6 8" opacity="0.4" />
+  <ellipse cx="400" cy="175" rx="200" ry="70" fill="none" stroke="#a855f7" stroke-width="1" stroke-dasharray="4 12" opacity="0.25" />
+
+  <!-- Center Floating 3D Isometric Inventory Box -->
+  <g transform="translate(400, 175)" filter="url(#softShadow)">
+    <!-- Box Base Shadow -->
+    <ellipse cx="0" cy="54" rx="65" ry="20" fill="#000000" opacity="0.65" filter="url(#glow)" />
+
+    <!-- Top Isometric Face -->
+    <polygon points="0,-52 60,-20 0,12 -60,-20" fill="url(#cubeTop)" />
+    <!-- Tape / Ribbon on Top Face -->
+    <polygon points="0,-52 15,-44 0,-36 -15,-44" fill="#fcd34d" opacity="0.85" />
+    <polygon points="0,12 15,4 0,-4 -15,4" fill="#fcd34d" opacity="0.85" />
+    
+    <!-- Left Isometric Face -->
+    <polygon points="-60,-20 0,12 0,76 -60,44" fill="url(#cubeLeft)" />
+    <!-- Right Isometric Face -->
+    <polygon points="0,12 60,-20 60,44 0,76" fill="url(#cubeRight)" />
+
+    <!-- Isometric Highlight Seams -->
+    <polyline points="-60,-20 0,12 60,-20" fill="none" stroke="#c7d2fe" stroke-width="1.5" opacity="0.7" />
+    <line x1="0" y1="12" x2="0" y2="76" stroke="#a5b4fc" stroke-width="1.5" opacity="0.8" />
+    
+    <!-- Holographic Energy Core Dot -->
+    <circle cx="0" cy="12" r="5" fill="#38bdf8" filter="url(#glow)" />
+    <circle cx="0" cy="12" r="2.5" fill="#ffffff" />
+  </g>
+
+  <!-- Glowing Accent Stars / Particles -->
+  <circle cx="200" cy="150" r="2" fill="#818cf8" opacity="0.8" />
+  <circle cx="600" cy="140" r="2.5" fill="#38bdf8" opacity="0.9" />
+  <circle cx="160" cy="240" r="1.5" fill="#c084fc" opacity="0.6" />
+  <circle cx="640" cy="230" r="2" fill="#818cf8" opacity="0.7" />
+
+  <!-- Top Pill Kicker -->
+  <g transform="translate(400, 290)">
+    <rect x="-115" y="-14" width="230" height="28" rx="14" fill="url(#pillBg)" stroke="rgba(99, 102, 241, 0.4)" stroke-width="1" />
+    <circle cx="-85" cy="0" r="3.5" fill="#22c55e" />
+    <text x="-70" y="4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" fill="#c7d2fe" letter-spacing="1.8">INVENTORY PLATFORM</text>
+  </g>
+
+  <!-- Main Hero Brand Title: SI-BARANG -->
+  <text x="400" y="375" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif" font-size="56" font-weight="900" fill="url(#textGrad)" letter-spacing="4" filter="url(#textGlow)">SI-BARANG</text>
+
+  <!-- Subtitle Tagline -->
+  <text x="400" y="418" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="url(#subGrad)" letter-spacing="3">SISTEM INFORMASI INVENTARIS BARANG</text>
+</svg>

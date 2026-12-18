@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Aplikasi manajemen inventaris barang lengkap dengan kontrol akses multi-role (Superadmin, Admin, Staff), kalkulasi transaksi stok otomatis, rollback safety, dan dokumen laporan siap cetak.">
+    <meta name="theme-color" content="#020617">
+    <title>SI-BARANG — FalakhDesk</title>
+    <link rel="canonical" href="https://falakh.my.id/projects/sibarang/">
+    <meta name="author" content="Isma&#039;il Falakh Wahyu Santana">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SI-BARANG — FalakhDesk">
+    <meta property="og:description" content="Aplikasi manajemen inventaris barang lengkap dengan kontrol akses multi-role (Superadmin, Admin, Staff), kalkulasi transaksi stok otomatis, rollback safety, dan dokumen laporan siap cetak.">
+    <meta property="og:url" content="https://falakh.my.id/projects/sibarang/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <script>
+        document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark';
+    </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+<header class="site-header">
+    <div class="nav-shell">
+        <a class="brand" href="/" aria-label="FalakhDesk home">
+            FalakhDesk        </a>
+
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+                            <a href="/#skills" class="">
+                    Skills                </a>
+                            <a href="/#projects" class="nav-active">
+                    Portofolio                </a>
+                            <a href="/#contact" class="">
+                    Contact                </a>
+                    </nav>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Ganti tema">
+                <span data-theme-label>Light Mode</span>
+            </button>
+
+            <a class="nav-cta" href="/#contact">Contact Me</a>
+            
+            <button class="menu-toggle" type="button" data-menu-toggle aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-menu" data-mobile-menu aria-label="Navigasi mobile" hidden>
+                    <a href="/#skills" class="">
+                Skills            </a>
+                    <a href="/#projects" class="nav-active">
+                Portofolio            </a>
+                    <a href="/#contact" class="">
+                Contact            </a>
+            </nav>
+</header>
+<main id="main-content">
+    
+<div class="project-detail-page section-wrap">
+    <!-- Back to Projects Top Navigation -->
+    <div class="detail-nav-bar">
+        <a href="/#projects" class="btn-back-nav">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            <span>Kembali ke Portofolio</span>
+        </a>
+    </div>
+
+    <!-- Section 1: Hero Showcase (2 Column Grid) -->
+    <section class="detail-hero-grid">
+        <div class="detail-preview-box">
+            <div class="detail-preview-inner">
+                                    <img src="/assets/images/sibarang/sibarang-cover.svg" alt="SI-BARANG" class="detail-hero-img" loading="eager">
+                            </div>
+        </div>
+
+        <div class="detail-header-content">
+            <p class="eyebrow">Sistem Informasi Inventaris Barang</p>
+            <h1 class="detail-title">SI-BARANG</h1>
+            
+            <p class="detail-lead-summary">
+                Aplikasi manajemen inventaris barang lengkap dengan kontrol akses multi-role (Superadmin, Admin, Staff), kalkulasi transaksi stok otomatis, rollback safety, dan dokumen laporan siap cetak.            </p>
+
+            <div class="detail-action-buttons">
+                                    <a href="https://faldesk.freedev.app/projects/sibarang/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-source-cta">
+                                                    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                                                <span>Live Demo</span>
+                    </a>
+                                    <a href="https://github.com/Athakasi/sibarang_demo" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-source-cta">
+                                                    <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+                                <path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 0 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 2.9.9.1-.7.4-1.1.7-1.4-2.2-.3-4.5-1.1-4.5-5 0-1.1.4-2 1-2.8-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1.1.8-.2 1.6-.3 2.5-.3s1.7.1 2.5.3c1.9-1.4 2.8-1.1 2.8-1.1.5 1.4.2 2.4.1 2.7.6.7 1 1.7 1 2.8 0 3.9-2.3 4.7-4.5 5 .4.3.7 1 .7 2v3c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2Z" />
+                            </svg>
+                                                <span>Source Code</span>
+                    </a>
+                
+                <a href="/#projects" class="btn btn-secondary">
+                    <span>Lihat Proyek Lain</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Detailed Overview & Metadata Card -->
+    <section class="detail-section">
+        <div class="detail-panel-card">
+            <div class="detail-description-body">
+                <h2 class="detail-subtitle">Tentang Proyek</h2>
+                <div class="detail-text-flow">
+                    SI-BARANG adalah platform manajemen inventaris barang komprehensif yang dirancang untuk mengotomatisasi pencatatan stok, pemantauan mutasi barang (masuk/keluar), dan pembuatan laporan inventaris siap cetak.<br />
+<br />
+Aplikasi ini dilengkapi dengan sistem otorisasi multi-role (Superadmin, Admin Gudang, dan Staff) menerapkan prinsip Least Privilege, validasi transaksi stok instan dengan keamanan database transaction (auto rollback jika kuantitas tidak mencukupi), fitur audit log aktivitas, serta quick demo switcher untuk kemudahan pengujian tanpa perlu konfigurasi manual.                </div>
+            </div>
+
+            <div class="detail-meta-grid">
+                <div class="detail-meta-item">
+                    <p class="meta-label">COMPANY / TYPE</p>
+                    <p class="meta-value">Independent Project</p>
+                </div>
+                <div class="detail-meta-item">
+                    <p class="meta-label">PERAN / ROLE</p>
+                    <p class="meta-value">Full-Stack Developer</p>
+                </div>
+                <div class="detail-meta-item">
+                    <p class="meta-label">TIMELINE</p>
+                    <p class="meta-value">2024 - Present</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Stack and Type Card -->
+    <section class="detail-section">
+        <div class="detail-panel-card stack-type-card">
+            <p class="meta-kicker">STACK AND TYPE</p>
+
+                            <div class="stack-group">
+                    <h3>Categories</h3>
+                    <div class="pill-row">
+                                                    <span class="stack-pill">FullStack</span>
+                                                    <span class="stack-pill">Web Application</span>
+                                                    <span class="stack-pill">Inventory Management</span>
+                                                    <span class="stack-pill">Enterprise Admin</span>
+                                            </div>
+                </div>
+            
+                            <div class="stack-group">
+                    <h3>Frameworks &amp; Architecture</h3>
+                    <div class="pill-row">
+                                                    <span class="stack-pill">PHP 8 Native / MVC</span>
+                                                    <span class="stack-pill">Custom Dark/Purple UI</span>
+                                                    <span class="stack-pill">Vanilla JavaScript ES6+</span>
+                                            </div>
+                </div>
+            
+                            <div class="stack-group">
+                    <h3>Code Languages</h3>
+                    <div class="pill-row">
+                                                    <span class="stack-pill">PHP</span>
+                                                    <span class="stack-pill">JavaScript</span>
+                                                    <span class="stack-pill">SQL (MySQL)</span>
+                                                    <span class="stack-pill">HTML5</span>
+                                                    <span class="stack-pill">CSS3</span>
+                                            </div>
+                </div>
+            
+                            <div class="stack-group">
+                    <h3>Tools &amp; Infrastructure</h3>
+                    <div class="pill-row">
+                                                    <span class="stack-pill">MySQL / MariaDB</span>
+                                                    <span class="stack-pill">Apache Server</span>
+                                                    <span class="stack-pill">Git &amp; GitLab</span>
+                                                    <span class="stack-pill">cPanel / Cloud Hosting</span>
+                                            </div>
+                </div>
+                    </div>
+    </section>
+
+    <!-- Section 4: Gallery Section -->
+    <section class="detail-section gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-bar">
+            <div>
+                <p class="eyebrow">SHOWCASE &amp; PREVIEW</p>
+                <h2 id="gallery-title">Gallery</h2>
+            </div>
+                            <span class="gallery-count-badge">8 Gambar / Tampilan</span>
+                    </div>
+
+                    <div class="gallery-grid">
+                                    <button type="button" class="gallery-card group" data-gallery-item data-index="0" aria-label="Buka gambar Halaman Login &amp; Quick Demo Authentication layar penuh">
+                        <div class="gallery-card-thumb">
+                            <img src="/assets/images/sibarang/01_login.svg" alt="Halaman Login &amp; Quick Demo Authentication" loading="lazy">
+                            <div class="gallery-card-overlay">
+                                <span class="btn-fullscreen-indicator">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M15 3h6v6"></path>
+                                        <path d="M9 21H3v-6"></path>
+                                        <path d="M21 3l-7 7"></path>
+                                        <path d="M3 21l7-7"></path>
+                                    </svg>
+                                    <span>View fullscreen</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="gallery-card-info">
+                            <h4>Halaman Login &amp; Quick Demo Authentication</h4>
+                            <p>Antarmuka login aman dengan tombol Login sebagai Admin otomatis dan reset database demo langsung dari https://faldesk.freedev.app/projects/sibarang/.</p>
+                        </div>
+                    </button>
+                                    <button type="button" class="gallery-card group" data-gallery-item data-index="1" aria-label="Buka gambar Dashboard Overview &amp; Ringkasan Inventaris layar penuh">
+                        <div class="gallery-card-thumb">
+                            <img src="/assets/images/sibarang/02_dashboard.svg" alt="Dashboard Overview &amp; Ringkasan Inventaris" loading="lazy">
+                            <div class="gallery-card-overlay">
+                                <span class="btn-fullscreen-indicator">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M15 3h6v6"></path>
+                                        <path d="M9 21H3v-6"></path>
+                                        <path d="M21 3l-7 7"></path>
+                                        <path d="M3 21l7-7"></path>
+                                    </svg>
+                                    <span>View fullscreen</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="gallery-card-info">
+                            <h4>Dashboard Overview &amp; Ringkasan Inventaris</h4>
+                            <p>Tampilan panel utama dengan metrik total 15 barang, mutasi keluar 10 item, serta tabel 5 barang yang baru ditambahkan secara real-time.</p>
+                        </div>
+                    </button>
+                                    <button type="button" class="gallery-card group" data-gallery-item data-index="2" aria-label="Buka gambar Manajemen Kategori Barang layar penuh">
+                        <div class="gallery-card-thumb">
+                            <img src="/assets/images/sibarang/03_kategori_barang.svg" alt="Manajemen Kategori Barang" loading="lazy">
+                            <div class="gallery-card-overlay">
+                                <span class="btn-fullscreen-indicator">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M15 3h6v6"></path>
+                                        <path d="M9 21H3v-6"></path>
+                                        <path d="M21 3l-7 7"></path>
+                                        <path d="M3 21l7-7"></path>
+                                    </svg>
+                                    <span>View fullscreen</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="gallery-card-info">
+                            <h4>Manajemen Kategori Barang</h4>
+                            <p>Halaman kelola kategori (Alat Laboratorium, ATK, Kebersihan &amp; Sanitasi, Peralatan Elektronik, Perlengkapan Kelas) dengan badge jumlah barang dan aksi Edit/Hapus.</p>
+                        </div>
+                    </button>
+                                    <button type="button" class="gallery-card group" data-gallery-item data-index="3" aria-label="Buka gambar Daftar Master Data Barang layar penuh">
+                        <div class="gallery-card-thumb">
+                            <img src="/assets/images/sibarang/04_daftar_barang.svg" alt="Daftar Master Data Barang" loading="lazy">
+                            <div class="gallery-card-overlay">
+                                <span class="btn-fullscreen-indicator">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M15 3h6v6"></path>
+                                        <path d="M9 21H3v-6"></path>
+                                        <path d="M21 3l-7 7"></path>
+                                        <path d="M3 21l7-7"></path>
+                                    </svg>
+                                    <span>View fullscreen</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="gallery-card-info">
+                            <h4>Daftar Master Data Barang</h4>
+                            <p>Katalog master barang lengkap dengan status badge kuantitas stok, tanggal input, keterangan detail barang, tombol Tambah Barang, dan Cetak Daftar.</p>
+                        </div>
+                    </button>
+                                    <button type="button" class="gallery-card group" data-gallery-item data-index="4" aria-label="Buka gambar Pencatatan Barang Masuk layar penuh">
+                        <div class="gallery-card-thumb">
+                            <img src="/assets/images/sibarang/05_barang_masuk.svg" alt="Pencatatan Barang Masuk" loading="lazy">
+                            <div class="gallery-card-overlay">
+                                <span class="btn-fullscreen-indicator">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M15 3h6v6"></path>
+                                        <path d="M9 21H3v-6"></path>
+                                        <path d="M21 3l-7 7"></path>
+                                        <path d="M3 21l7-7"></path>
+                                    </svg>
+                                    <span>View fullscreen</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="gallery-card-info">
+                            <h4>Pencatatan Barang Masuk</h4>
+                            <p>Modul pencatatan barang masuk dari supplier dengan fitur filter rentang periode tanggal, tombol input transaksi masuk, dan tombol Cetak Riwayat.</p>
+                        </div>
+                    </button>
+                                    <button type="button" class="gallery-card group" data-gallery-item data-index="5" aria-label="Buka gambar Pencatatan Barang Keluar layar penuh">
+                        <div class="gallery-card-thumb">
+                            <img src="/assets/images/sibarang/06_barang_keluar.svg" alt="Pencatatan Barang Keluar" loading="lazy">
+                            <div class="gallery-card-overlay">
+                                <span class="btn-fullscreen-indicator">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M15 3h6v6"></path>
+                                        <path d="M9 21H3v-6"></path>
+                                        <path d="M21 3l-7 7"></path>
+                                        <path d="M3 21l7-7"></path>
+                                    </svg>
+                                    <span>View fullscreen</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="gallery-card-info">
+                            <h4>Pencatatan Barang Keluar</h4>
+                            <p>Pencatatan mutasi barang keluar beserta kuantitas pengurangan (-10), tanggal transaksi, keterangan distribusi (seperti refill dispenser wastafel gedung utama), dan tombol Hapus/Cetak.</p>
+                        </div>
+                    </button>
+                                    <button type="button" class="gallery-card group" data-gallery-item data-index="6" aria-label="Buka gambar Laporan Rekapitulasi Arus Stok layar penuh">
+                        <div class="gallery-card-thumb">
+                            <img src="/assets/images/sibarang/07_laporan.svg" alt="Laporan Rekapitulasi Arus Stok" loading="lazy">
+                            <div class="gallery-card-overlay">
+                                <span class="btn-fullscreen-indicator">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M15 3h6v6"></path>
+                                        <path d="M9 21H3v-6"></path>
+                                        <path d="M21 3l-7 7"></path>
+                                        <path d="M3 21l7-7"></path>
+                                    </svg>
+                                    <span>View fullscreen</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="gallery-card-info">
+                            <h4>Laporan Rekapitulasi Arus Stok</h4>
+                            <p>Modul rekapitulasi mutasi stok barang masuk dan keluar dengan filter periode tanggal, ringkasan metrik kuantitas, dan tabel status stok akhir.</p>
+                        </div>
+                    </button>
+                                    <button type="button" class="gallery-card group" data-gallery-item data-index="7" aria-label="Buka gambar Cetak Dokumen Laporan (Print Ready) layar penuh">
+                        <div class="gallery-card-thumb">
+                            <img src="/assets/images/sibarang/08_print_laporan.svg" alt="Cetak Dokumen Laporan (Print Ready)" loading="lazy">
+                            <div class="gallery-card-overlay">
+                                <span class="btn-fullscreen-indicator">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M15 3h6v6"></path>
+                                        <path d="M9 21H3v-6"></path>
+                                        <path d="M21 3l-7 7"></path>
+                                        <path d="M3 21l7-7"></path>
+                                    </svg>
+                                    <span>View fullscreen</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="gallery-card-info">
+                            <h4>Cetak Dokumen Laporan (Print Ready)</h4>
+                            <p>Tampilan cetak dokumen laporan resmi siap print atau export PDF dengan ringkasan mutasi (+0 Masuk, -10 Keluar, 15 Jenis Barang) dan tabel posisi stok.</p>
+                        </div>
+                    </button>
+                            </div>
+            </section>
+</div>
+
+<!-- Fullscreen Gallery Lightbox Modal -->
+    <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-hidden="true" hidden>
+        <div class="gallery-modal-backdrop" data-gallery-backdrop></div>
+        
+        <div class="gallery-modal-shell">
+            <!-- Modal Top Bar -->
+            <div class="gallery-modal-header">
+                <div class="gallery-modal-title-wrap">
+                    <p class="modal-project-tag">SI-BARANG Gallery</p>
+                    <h3 id="modalImageTitle" class="modal-image-title">Judul Tampilan</h3>
+                </div>
+                <div class="gallery-modal-actions">
+                    <span id="modalImageCounter" class="modal-counter-badge">1 / 8</span>
+                    <button type="button" class="btn-modal-close" data-gallery-close aria-label="Tutup Galeri">
+                        <span>Tutup ✕</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Main Stage / Viewport -->
+            <div class="gallery-modal-stage">
+                <button type="button" class="modal-nav-arrow prev" data-gallery-prev aria-label="Gambar Sebelumnya">
+                    ‹
+                </button>
+                
+                <div class="modal-image-container">
+                    <img id="modalMainImage" src="" alt="Fullscreen preview" class="modal-main-img">
+                </div>
+
+                <button type="button" class="modal-nav-arrow next" data-gallery-next aria-label="Gambar Selanjutnya">
+                    ›
+                </button>
+            </div>
+
+            <!-- Modal Footer Caption -->
+            <div class="gallery-modal-footer">
+                <p id="modalImageDesc" class="modal-image-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery JSON Data for Lightbox Script -->
+    <script id="galleryData" type="application/json">
+        [{"title":"Halaman Login \u0026 Quick Demo Authentication","description":"Antarmuka login aman dengan tombol Login sebagai Admin otomatis dan reset database demo langsung dari https:\/\/faldesk.freedev.app\/projects\/sibarang\/.","image_url":"\/assets\/images\/sibarang\/01_login.svg"},{"title":"Dashboard Overview \u0026 Ringkasan Inventaris","description":"Tampilan panel utama dengan metrik total 15 barang, mutasi keluar 10 item, serta tabel 5 barang yang baru ditambahkan secara real-time.","image_url":"\/assets\/images\/sibarang\/02_dashboard.svg"},{"title":"Manajemen Kategori Barang","description":"Halaman kelola kategori (Alat Laboratorium, ATK, Kebersihan \u0026 Sanitasi, Peralatan Elektronik, Perlengkapan Kelas) dengan badge jumlah barang dan aksi Edit\/Hapus.","image_url":"\/assets\/images\/sibarang\/03_kategori_barang.svg"},{"title":"Daftar Master Data Barang","description":"Katalog master barang lengkap dengan status badge kuantitas stok, tanggal input, keterangan detail barang, tombol Tambah Barang, dan Cetak Daftar.","image_url":"\/assets\/images\/sibarang\/04_daftar_barang.svg"},{"title":"Pencatatan Barang Masuk","description":"Modul pencatatan barang masuk dari supplier dengan fitur filter rentang periode tanggal, tombol input transaksi masuk, dan tombol Cetak Riwayat.","image_url":"\/assets\/images\/sibarang\/05_barang_masuk.svg"},{"title":"Pencatatan Barang Keluar","description":"Pencatatan mutasi barang keluar beserta kuantitas pengurangan (-10), tanggal transaksi, keterangan distribusi (seperti refill dispenser wastafel gedung utama), dan tombol Hapus\/Cetak.","image_url":"\/assets\/images\/sibarang\/06_barang_keluar.svg"},{"title":"Laporan Rekapitulasi Arus Stok","description":"Modul rekapitulasi mutasi stok barang masuk dan keluar dengan filter periode tanggal, ringkasan metrik kuantitas, dan tabel status stok akhir.","image_url":"\/assets\/images\/sibarang\/07_laporan.svg"},{"title":"Cetak Dokumen Laporan (Print Ready)","description":"Tampilan cetak dokumen laporan resmi siap print atau export PDF dengan ringkasan mutasi (+0 Masuk, -10 Keluar, 15 Jenis Barang) dan tabel posisi stok.","image_url":"\/assets\/images\/sibarang\/08_print_laporan.svg"}]    </script>
+</main>
+</main>
+<footer class="site-footer">
+    <p>&copy; 2026 FalakhDesk</p>
+</footer>
+<script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
+
